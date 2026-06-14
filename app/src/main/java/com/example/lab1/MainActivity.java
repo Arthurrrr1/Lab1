@@ -73,5 +73,27 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
         });
+
+        // Логіка для трикутника
+        EditText baseInput = findViewById(R.id.baseInput);
+        EditText triangleHeightInput = findViewById(R.id.triangleHeightInput);
+        Button calculateTriangleBtn = findViewById(R.id.calculateTriangleBtn);
+        TextView triangleResultText = findViewById(R.id.triangleResultText);
+
+        calculateTriangleBtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String baseStr = baseInput.getText().toString();
+                String heightStr = triangleHeightInput.getText().toString();
+                if (!baseStr.isEmpty() && !heightStr.isEmpty()) {
+                    double base = Double.parseDouble(baseStr);
+                    double height = Double.parseDouble(heightStr);
+                    double area = 0.5 * base * height;
+                    triangleResultText.setText("Результат трикутника: " + String.format("%.2f", area));
+                } else {
+                    triangleResultText.setText("Будь ласка, введіть основу та висоту");
+                }
+            }
+        });
     }
 }
