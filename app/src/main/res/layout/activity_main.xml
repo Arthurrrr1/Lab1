@@ -72,7 +72,48 @@
             android:layout_height="wrap_content"
             android:text="Результат квадрата:"
             android:textSize="18sp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Площа прямокутника"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/widthInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:hint="Введіть ширину"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/heightInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:hint="Введіть довжину"
+            android:inputType="numberDecimal" />
+
+        <Button
+            android:id="@+id/calculateRectBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Розрахувати площу прямокутника"
             android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:id="@+id/rectResultText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Результат прямокутника:"
+            android:textSize="18sp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="30dp"/>
 
     </LinearLayout>
 </ScrollView>

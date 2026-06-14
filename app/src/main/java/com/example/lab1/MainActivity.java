@@ -51,5 +51,27 @@ public class MainActivity extends AppCompatActivity {
                 }
             }
         });
+
+        // Логіка для прямокутника
+        EditText widthInput = findViewById(R.id.widthInput);
+        EditText heightInput = findViewById(R.id.heightInput);
+        Button calculateRectBtn = findViewById(R.id.calculateRectBtn);
+        TextView rectResultText = findViewById(R.id.rectResultText);
+
+        calculateRectBtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String widthStr = widthInput.getText().toString();
+                String heightStr = heightInput.getText().toString();
+                if (!widthStr.isEmpty() && !heightStr.isEmpty()) {
+                    double width = Double.parseDouble(widthStr);
+                    double height = Double.parseDouble(heightStr);
+                    double area = width * height;
+                    rectResultText.setText("Результат прямокутника: " + String.format("%.2f", area));
+                } else {
+                    rectResultText.setText("Будь ласка, введіть ширину та довжину");
+                }
+            }
+        });
     }
 }
